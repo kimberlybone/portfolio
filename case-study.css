@@ -76,14 +76,12 @@ figcaption{margin-top:10px;font-size:14px;line-height:1.5;color:var(--muted);max
 .facts dd + dd{margin-top:12px}
 .facts .tradeoff{padding:14px 18px 16px;border-top:0;border-left:3px solid var(--gold);background:var(--tint)}
 
-/* Workstreams (Sister) */
-.workstream{display:flex;flex-wrap:wrap;gap:20px 56px;padding:48px 0;border-top:1px solid var(--line)}
-.workstream-head{flex:0 0 280px;min-width:0}
-.workstream h3{margin:0;font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.2}
-.workstream .status-tag{display:inline-block;margin-top:12px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
-.workstream ul{flex:999 1 440px;min-width:0;max-width:640px;margin:0;padding-left:20px;color:var(--body)}
-.workstream li{margin-bottom:12px}
-.workstream li:last-child{margin-bottom:0}
+/* Work list (Sister) */
+.work-list{margin:0;max-width:1000px;border-bottom:1px solid var(--line)}
+.work-row{display:grid;grid-template-columns:1fr;gap:6px 40px;padding:22px 0;border-top:1px solid var(--line)}
+@media (min-width:760px){.work-row{grid-template-columns:240px 1fr}}
+.work-row dt{font-family:var(--serif);font-size:24px;line-height:1.25}
+.work-row dd{margin:0;max-width:640px;color:var(--body)}
 
 /* Where it stands */
 .standing{display:grid;grid-template-columns:1fr;border:1px solid var(--line);background:var(--tint)}
